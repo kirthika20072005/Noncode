@@ -1,0 +1,164 @@
+/* 1. Root Variables for Colors and Fonts - Techy Dark Theme */
+:root {
+    --primary-color: #6C63FF; /* Modern violet-blue */
+    --secondary-color: #4B44B2; /* Darker shade for hover */
+    --background-color: #0F172A; /* Dark blue-grey (like slate-900) */
+    --surface-color: #1E293B; /* For cards and surfaces (like slate-800) */
+    --text-primary: #F1F5F9; /* Light text for dark bg (like slate-100) */
+    --text-secondary: #94A3B8; /* Greyer text (like slate-400) */
+    --border-color: #334155; /* (like slate-700) */
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    --font-family: 'Poppins', sans-serif;
+}
+
+/* 2. General Body and Layout Styles */
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* 3. Component Styles (Cards, Buttons, Inputs) */
+
+/* Use this for main content areas */
+.card {
+    background: var(--surface-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 2rem;
+    margin-top: 2rem;
+    text-align: left;
+    border: 1px solid var(--border-color);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+h1 {
+    color: var(--primary-color); /* Make main headings stand out */
+}
+
+p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+/* Primary Button Style */
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--text-primary);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: var(--font-family);
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* Input Style */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: var(--font-family);
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.25); /* Adjusted shadow color */
+}
+
+/* 4. AI Assistant / Chat styles */
+.chat-history {
+    height: 400px;
+    overflow-y: auto;
+    margin-bottom: 1.5rem;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--background-color); /* Match body background */
+}
+
+.chat-message {
+    padding: 12px 18px;
+    border-radius: 18px;
+    margin-bottom: 1rem;
+    max-width: 80%;
+    line-height: 1.5;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.chat-message.user {
+    background-color: var(--primary-color);
+    color: var(--text-primary);
+    border-bottom-right-radius: 4px;
+    margin-left: auto;
+}
+
+.chat-message.assistant {
+    background-color: var(--surface-color);
+    color: var(--text-primary);
+    border-bottom-left-radius: 4px;
+}
+
+.chat-input-area {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.chat-input-area input {
+    flex-grow: 1;
+}
+
+.chat-input-area button {
+    background-color: var(--primary-color);
+    color: var(--text-primary);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.chat-input-area button:hover {
+    background-color: var(--secondary-color);
+}
